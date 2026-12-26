@@ -1,0 +1,21 @@
+test_avoid (test_control.ControllerTests.test_avoid) ... ok
+test_avoidance_timeout (test_control.ControllerTests.test_avoidance_timeout) ... ok
+test_blocked_search (test_control.ControllerTests.test_blocked_search) ... ok
+test_center_and_distance (test_control.ControllerTests.test_center_and_distance) ... ok
+test_confidence (test_control.ControllerTests.test_confidence) ... ok
+test_emergency (test_control.ControllerTests.test_emergency) ... ok
+test_follow (test_control.ControllerTests.test_follow) ... ok
+test_full_rotation_actual_odometry (test_control.ControllerTests.test_full_rotation_actual_odometry) ... ok
+test_lost_stop_then_search (test_control.ControllerTests.test_lost_stop_then_search) ... ok
+test_missing_sensor (test_control.ControllerTests.test_missing_sensor) ... ok
+test_near_target_stops (test_control.ControllerTests.test_near_target_stops) ... ok
+test_reacquire (test_control.ControllerTests.test_reacquire) ... ok
+test_reverse_search (test_control.ControllerTests.test_reverse_search) ... ok
+test_right_avoid (test_control.ControllerTests.test_right_avoid) ... ok
+test_scan_geometry (test_control.ControllerTests.test_scan_geometry) ... ok
+test_smooth_turn (test_control.ControllerTests.test_smooth_turn) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK

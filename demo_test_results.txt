@@ -1,0 +1,4 @@
+circle states: {'FOLLOW': 830, 'AVOID': 10} min clearance: 0.13 last error: none collision: False max gap: 3.35
+loss states: {'FOLLOW': 30, 'LOST_STOP': 5, 'SEARCH': 197, 'ERROR': 118} min clearance: 100 last error: TARGET_NOT_FOUND: 360 degree search complete collision: False max gap: 9.43
+front_obstacle states: {'AVOID': 60, 'LOST_STOP': 16, 'SEARCH': 6, 'FOLLOW': 18} min clearance: 0.5 last error: none collision: False max gap: 2.35
+Offline scenario checks passed.

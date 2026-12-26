@@ -1,0 +1,10 @@
+.venv/
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.bag
+*.db3
